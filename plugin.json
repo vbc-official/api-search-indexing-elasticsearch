@@ -1,0 +1,17 @@
+{
+  "name": "api-search-indexing-elasticsearch",
+  "displayName": "Full-Text Search Indexing and Sync with Meilisearch or OpenSearch (Lập chỉ mục Tìm kiếm Toàn văn và Đồng bộ với Meilisearch hoặc OpenSearch)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-search-indexing-elasticsearch",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Full-Text Search Indexing and Sync with Meilisearch or OpenSearch | Lập chỉ mục Tìm kiếm Toàn văn và Đồng bộ với Meilisearch hoặc OpenSearch - Thiết kế kiến trúc tìm kiếm toàn văn độ",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-search-indexing-elasticsearch (Lập chỉ mục Tìm kiếm Toàn văn và Đồng bộ với Meilisearch hoặc OpenSearch) to my current task",
+    "Validate inputs and checklist for api-search-indexing-elasticsearch"
+  ]
+}
